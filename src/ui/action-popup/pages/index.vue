@@ -37,6 +37,7 @@
           </UButton>
 
           <div class="flex justify-evenly my-6">
+            <RouterLink to="/action-popup/url-paths">URL Paths</RouterLink>
             <RouterLink to="/action-popup/playground">Playground</RouterLink>
 
             <a href="https://github.com/mubaidr/vite-vue3-browser-extension-v3">
